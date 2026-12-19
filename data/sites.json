@@ -3,7 +3,7 @@
     "asOf": "2026-12-19",
     "series": "中国通史本体论",
     "repo": "https://github.com/yejinlei/tongshi-ontology",
-    "textRoot": "https://github.com/yejinlei/china-history/tree/master/",
+    "textRoot": "https://yejinlei.github.io/china-history/",
     "note": "书目按正史序排列；原文与白话目录在「二十四史」仓库逐部可读，各断代本体论子站另行分册，本站只做登记与跳转。",
     "bookCount": 24,
     "baihuaCount": 21

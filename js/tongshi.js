@@ -70,8 +70,8 @@
   /* ── 文献目录 ─────────────────────────────────────── */
   function bookUrl(dir, name) {
     if (!dir) return '';
-    var root = 'https://github.com/yejinlei/china-history/tree/master/';
-    return root + encodeURIComponent(dir + '/' + name + '.html');
+    var root = 'https://yejinlei.github.io/china-history/';
+    return root + encodeURIComponent(dir) + '/' + encodeURIComponent(name) + '.html';
   }
 
   function renderSites() {
