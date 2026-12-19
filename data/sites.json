@@ -1,0 +1,69 @@
+{
+  "meta": {
+    "asOf": "2026-12-19",
+    "series": "中国通史本体论",
+    "repo": "https://github.com/yejinlei/tongshi-ontology",
+    "textRoot": "https://github.com/yejinlei/china-history/tree/master/",
+    "note": "书目按正史序排列；原文与白话目录在「二十四史」仓库逐部可读，各断代本体论子站另行分册，本站只做登记与跳转。",
+    "bookCount": 24,
+    "baihuaCount": 21
+  },
+  "books": [
+    { "no": 1, "name": "史记", "dir": "史记", "baihua": null, "author": "西汉·司马迁", "era": "上古—西汉", "volumes": 130, "note": "纪传体之祖，本站史记部分另设本体论子站。" },
+    { "no": 2, "name": "汉书", "dir": "汉书", "baihua": null, "author": "东汉·班固", "era": "西汉", "volumes": 100, "note": "断代纪传体首例，创《地理志》《艺文志》。" },
+    { "no": 3, "name": "后汉书", "dir": "后汉书", "baihua": "后汉书-白话", "author": "南朝宋·范晔", "era": "东汉", "volumes": 120, "note": "纪传体断代史，创党锢、独行、逸民诸传。" },
+    { "no": 4, "name": "三国志", "dir": "三国志", "baihua": null, "author": "西晋·陈寿", "era": "三国", "volumes": 65, "note": "分国叙事，裴松之注广征异闻。" },
+    { "no": 5, "name": "晋书", "dir": "晋书", "baihua": "晋书-白话", "author": "唐·房玄龄等", "era": "两晋", "volumes": 130, "note": "载记体叙十六国，为唐初官修。" },
+    { "no": 6, "name": "宋书", "dir": "宋书", "baihua": "宋书-白话", "author": "南朝梁·沈约", "era": "南朝宋", "volumes": 100, "note": "八志上溯三国，保存律历、乐、州郡旧制。" },
+    { "no": 7, "name": "南齐书", "dir": "南齐书", "baihua": "南齐书-白话", "author": "南朝梁·萧子显", "era": "南朝齐", "volumes": 59, "note": "南朝人记南朝事，史料直接。" },
+    { "no": 8, "name": "梁书", "dir": "梁书", "baihua": "梁书-白话", "author": "唐·姚思廉", "era": "南朝梁", "volumes": 56, "note": "姚氏父子相继纂成，记梁五十六年。" },
+    { "no": 9, "name": "陈书", "dir": "陈书", "baihua": "陈书-白话", "author": "唐·姚思廉", "era": "南朝陈", "volumes": 36, "note": "二十四史中卷帙最简之一，记陈五帝。" },
+    { "no": 10, "name": "魏书", "dir": "魏书", "baihua": "魏书-白话", "author": "北齐·魏收", "era": "北魏", "volumes": 130, "note": "记北魏兴衰，创《序记》《释老志》。" },
+    { "no": 11, "name": "北齐书", "dir": "北齐书", "baihua": "北齐书-白话", "author": "唐·李百药", "era": "北齐", "volumes": 50, "note": "北齐一朝实录与家传参纂而成。" },
+    { "no": 12, "name": "周书", "dir": "周书", "baihua": "周书-白话", "author": "唐·令狐德棻等", "era": "北周", "volumes": 50, "note": "兼叙西魏、北周，附记梁陈史事。" },
+    { "no": 13, "name": "隋书", "dir": "隋书", "baihua": "隋书-白话", "author": "唐·魏征等", "era": "隋", "volumes": 85, "note": "十志（五代史志）最富内容，通贯梁陈齐周隋。" },
+    { "no": 14, "name": "南史", "dir": "南史", "baihua": "南史-白话", "author": "唐·李延寿", "era": "南朝", "volumes": 80, "note": "删并宋齐梁陈四书为通史体。" },
+    { "no": 15, "name": "北史", "dir": "北史", "baihua": "北史-白话", "author": "唐·李延寿", "era": "北朝", "volumes": 100, "note": "删并魏齐周隋四书为通史体。" },
+    { "no": 16, "name": "旧唐书", "dir": "旧唐书", "baihua": "旧唐书-白话", "author": "后晋·刘昫等", "era": "唐", "volumes": 200, "note": "唐实录国史为据，保存原始材料最多。" },
+    { "no": 17, "name": "新唐书", "dir": "新唐书", "baihua": "新唐书-白话", "author": "宋·欧阳修、宋祁", "era": "唐", "volumes": 225, "note": "重加笔削，增表与兵、选举诸志。" },
+    { "no": 18, "name": "旧五代史", "dir": "旧五代史", "baihua": "旧五代史-白话", "author": "宋·薛居正等", "era": "五代", "volumes": 150, "note": "五代各自为史，后由《永乐大典》辑复。" },
+    { "no": 19, "name": "新五代史", "dir": "新五代史", "baihua": "新五代史-白话", "author": "宋·欧阳修", "era": "五代", "volumes": 74, "note": "私修史书，仿《春秋》笔法立本纪与十国世家。" },
+    { "no": 20, "name": "宋史", "dir": "宋史", "baihua": "宋史-白话", "author": "元·脱脱等", "era": "两宋", "volumes": 496, "note": "二十四史中卷帙最巨，志表最备。" },
+    { "no": 21, "name": "辽史", "dir": "辽史", "baihua": "辽史-白话", "author": "元·脱脱等", "era": "辽", "volumes": 116, "note": "契丹国史，创营卫、兵卫诸志。" },
+    { "no": 22, "name": "金史", "dir": "金史", "baihua": "金史-白话", "author": "元·脱脱等", "era": "金", "volumes": 135, "note": "女真立国始末，志书条理整饬。" },
+    { "no": 23, "name": "元史", "dir": "元史", "baihua": "元史-白话", "author": "明·宋濂等", "era": "元", "volumes": 210, "note": "据元代实录与后妃功臣传仓促成书。" },
+    { "no": 24, "name": "明史", "dir": "明史", "baihua": "明史-白话", "author": "清·张廷玉等", "era": "明", "volumes": 332, "note": "纂修近百年，体例谨严，为二十四史殿军。" }
+  ],
+  "sites": [
+    {
+      "key": "shiji",
+      "name": "《史记》深度本体论",
+      "kind": "ontology",
+      "url": "https://yejinlei.github.io/shiji-ontology/",
+      "repo": "https://github.com/yejinlei/shiji-ontology",
+      "prefix": "sj_",
+      "desc": "二十四史系列第一部：一百三十篇全文与白话、三家注、人物与事件的六轴七层本体，附时空舆图。",
+      "status": "已上线"
+    },
+    {
+      "key": "chronosino",
+      "name": "华夏时空 · ChronoSino",
+      "kind": "ontology",
+      "url": "https://yejinlei.github.io/agent-history/",
+      "repo": "https://github.com/yejinlei/agent-history",
+      "prefix": "cs_",
+      "desc": "本体驱动的通史应用：时间轴、地图与实体图谱联动，支持上传史料经解析抽取后挂载到本体主干。",
+      "status": "半成品"
+    },
+    {
+      "key": "history-ontology",
+      "name": "中国历史本体论工程",
+      "kind": "project",
+      "url": "https://yejinlei.github.io/history/",
+      "repo": "https://github.com/yejinlei/history",
+      "prefix": "ho_",
+      "desc": "工程总纲：四轴七层架构、单本史书与历史全景的构建方案、现代史学范式与建设路线图。",
+      "status": "已上线"
+    }
+  ]
+}
